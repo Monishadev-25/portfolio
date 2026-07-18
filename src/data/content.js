@@ -160,7 +160,6 @@ export const EXPERIENCE = [
 
 export const CONTACT = {
   email: 'muthumonishaelango4@gmail.com',
-  phone: '+91 9994608972',
   location: 'India',
   github: 'github.com/monisha',
   linkedin: 'https://www.linkedin.com/in/muthumonisha-e-0887b6138/',
