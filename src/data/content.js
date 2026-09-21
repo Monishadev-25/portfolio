@@ -1,5 +1,4 @@
-// All copy + structured content lives here.
-// Pages/components stay presentational — edit this file to update the site.
+import resume_matcher_thumbnail from '../assets/resume_matcher_thumbnail.png';
 
 export const NAV_ITEMS = [
   { id: 'home', label: 'Home', icon: 'home' },
@@ -93,44 +92,52 @@ export const SKILL_CATEGORIES = [
 
 export const PROJECTS = [
   {
-    title: 'Hospital Management System',
-    tags: ['Laravel', 'PHP', 'MySQL'],
-    link: '#',
+    title: 'Resume Matcher',
+    tags: ['React js','PostgresSQL','Python','LLM'],
+    link: 'https://github.com/Monishadev-25/resume_matcher',
+    thumbnail: resume_matcher_thumbnail
   },
   {
     title: 'TaskFlow Manager',
     tags: ['Laravel', 'Livewire', 'Alpine.js'],
     link: '#',
+    thumbnail: '../assets/about.png'
   },
   {
     title: 'E-Learning Platform',
     tags: ['Laravel', 'React', 'MySQL'],
     link: '#',
+    thumbnail: '../assets/about.png'
   },
   {
     title: 'Portfolio Website',
     tags: ['React', 'Tailwind CSS', 'Framer'],
     link: '#',
+    thumbnail: '../assets/about.png'
   },
   {
     title: 'Hospital Management System',
     tags: ['Laravel', 'PHP', 'MySQL'],
     link: '#',
+    thumbnail: '../assets/about.png'
   },
   {
     title: 'TaskFlow Manager',
     tags: ['Laravel', 'Livewire', 'Alpine.js'],
     link: '#',
+    thumbnail: '../assets/about.png'
   },
   {
     title: 'E-Learning Platform',
     tags: ['Laravel', 'React', 'MySQL'],
     link: '#',
+    thumbnail: '../assets/about.png'
   },
   {
     title: 'Portfolio Website',
     tags: ['React', 'Tailwind CSS', 'Framer'],
     link: '#',
+    thumbnail: '../assets/about.png'
   },
 ];
 
